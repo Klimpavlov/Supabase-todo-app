@@ -1,17 +1,17 @@
-## BaaS - Backend as a Service на примере Supabase
+## BaaS - Backend as a Service example with Supabase
 
 ![BaaS](./images/baas.png)
 
-Основные возможности BaaS:
+Key features of BaaS:
 
-- Аутентификация и авторизация - готовые решения для входа через email, соцсети, OAuth
-- База данных - облачное хранилище с API для CRUD операций, часто в реальном времени
-- Файловое хранилище - загрузка и хранение изображений, видео, документов
-- API и serverless функции - бэкенд-логика без управления серверами
-- Push-уведомления - отправка уведомлений на мобильные устройства
-- Аналитика - сбор данных о пользователях и их поведении
-- Безопасность - встроенные правила доступа и шифрование данных
+- Authentication and authorization - ready-made solutions for logging in via email, social networks, OAuth
+- Database - cloud storage with API for CRUD operations, often in real time
+- File storage - uploading and storing images, videos, documents
+- API and serverless functions - backend logic without server management
+- Push notifications - Sending notifications to mobile devices
+- Analytics - collecting data about users and their behavior
+- Security - built-in access rules and data encryption
 
-Примеры сервисов: Firebase, Supabase, AWS Amplify, Back4App.
+Examples: Firebase, Supabase, AWS Amplify, Back4App.
 
 ![SupabaseVsFirebase](./images/supabase-vs-firebase.png)

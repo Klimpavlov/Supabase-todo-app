@@ -1,12 +1,13 @@
 'use client';
-
+import {signIn} from "@/app/actions/auth";
+import {useActionState} from "react";
 const initialState = { error: '' };
 
 export function LoginForm() {
-  const state = initialState;
+    const [state, formAction] = useActionState(signIn, initialState);
 
   return (
-    <form className="space-y-4">
+    <form action={formAction} className="space-y-4">
       <div>
         <label htmlFor="email" className="block text-sm font-medium">
           Email
